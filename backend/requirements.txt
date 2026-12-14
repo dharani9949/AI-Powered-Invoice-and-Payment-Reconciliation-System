@@ -1,0 +1,19 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+sqlalchemy==2.0.36
+python-multipart==0.0.20
+pandas==2.2.3
+openpyxl==3.1.5
+rapidfuzz==3.11.0
+opencv-python-headless==4.10.0.84
+pillow==11.1.0
+pypdf==5.1.0
+pypdfium2==4.30.1
+winocr==0.0.15; sys_platform == "win32"
+pytesseract==0.3.13
+reportlab==4.2.5
+python-dotenv==1.0.1
+pytest==8.3.4
+httpx==0.28.1

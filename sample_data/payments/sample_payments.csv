@@ -1,0 +1,7 @@
+transaction_id,payment_date,vendor_name,invoice_reference,transaction_amount,currency,payment_status
+TXN-8001,2026-11-14,Acme Cloud Services,INV-2026-1001,2200.0,USD,completed
+TXN-8002,2026-11-15,Northwind Logistics,INV-2026-1002,1650.0,USD,completed
+TXN-8003,2026-11-18,BluePeak Consulting,INV-2026-1003,2500.0,USD,completed
+TXN-8004,2026-11-19,Summit Hardware Supply Co,INV-2026-1004,1800.0,USD,completed
+TXN-8005,2026-11-20,Apex Facility Cleaners,INV-2026-1005,1200.0,USD,completed
+TXN-8006,2026-11-21,Stellar Design Studio LLC,,950.0,USD,completed
